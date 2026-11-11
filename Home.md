@@ -14,6 +14,9 @@ This wiki never says where to get them.
 - **[Will it run on my device?](Will-it-run-on-my-device)** What has been tested, and what you need.
 - **[Install and update](Install-and-update)** Get the app and keep it up to date.
 - **[First setup](First-setup)** Point the app at your game files and keys.
+- **[Settings explained](Settings-explained)** Every setting, in the app's words.
+- **[Frame generation](Frame-generation)** Smoother motion, and how it works with the frame rate limit.
+- **[Heat and battery](Heat-and-battery)** Staying cool on long sessions.
 - **[Something went wrong](Troubleshooting)** Fixes by symptom.
 - **[Reporting a bug](Reporting-a-bug)** How to send a report we can act on.
 

@@ -6,6 +6,12 @@
 - [Install and update](Install-and-update)
 - [First setup](First-setup)
 
+**Playing**
+- [Settings explained](Settings-explained)
+- [Frame generation](Frame-generation)
+- [Using LSFG](Using-LSFG)
+- [Heat and battery](Heat-and-battery)
+
 **When something goes wrong**
 - [Troubleshooting](Troubleshooting)
 - [Reporting a bug](Reporting-a-bug)
