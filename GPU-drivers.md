@@ -6,8 +6,9 @@ This page helps you choose the graphics driver the game uses, and try another wh
 ## The choices
 - **Turnip (bundled)** (the default on Adreno GPUs): the open-source Mesa driver for Adreno GPUs that comes with this
   app, with our fixes. It was the fastest choice on the devices we tested, and it is the one we test most.
-- **System driver**: the driver that came with your device. It needs nothing installed. Use it when the other drivers
-  fail.
+- **System driver**: the driver that came with your device. It needs nothing installed. On the AYN Odin 3 and the
+  AYN Thor it does not start the game at the moment (see [Known issues](Known-issues)); on other devices it may be
+  worth a try when the other drivers fail.
 - **A driver from a .zip**: **Install a driver…** takes a driver package made for emulators, such as another Turnip
   build or a packaged Qualcomm driver. Installed drivers are listed with their name, version and author; **X** twice
   removes one.

@@ -21,10 +21,14 @@ This wiki never says where to get them.
 - **[Saves](Saves)** Back up, import and restore your save.
 - **[Something went wrong](Troubleshooting)** Fixes by symptom.
 - **[Reporting a bug](Reporting-a-bug)** How to send a report we can act on.
+- **[Known issues](Known-issues)** What we know about and are still fixing.
+- **[FAQ](FAQ)** Short answers to common questions.
 
 ## About this project
 This project was built with extensive AI assistance (Claude, through Claude Code). Without it, the project would not
 exist. Changes are tested on real devices before they are released. The source is on
 [GitHub](https://github.com/winterskycode/freudentranen) under the AGPL-3.0.
+More in [How this was made](How-this-was-made), [Credits and licences](Credits-and-licences) and
+[Contributing](Contributing).
 
 Not affiliated with Nintendo. The Legend of Zelda and Nintendo Switch are trademarks of Nintendo.

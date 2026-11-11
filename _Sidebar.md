@@ -19,3 +19,10 @@
 **When something goes wrong**
 - [Troubleshooting](Troubleshooting)
 - [Reporting a bug](Reporting-a-bug)
+- [Known issues](Known-issues)
+- [FAQ](FAQ)
+
+**About**
+- [How this was made](How-this-was-made)
+- [Credits and licences](Credits-and-licences)
+- [Contributing](Contributing)

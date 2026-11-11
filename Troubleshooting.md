@@ -9,8 +9,9 @@ Open **Tools › Game files** and check each row. If a file was moved, deleted o
 so; pick it again. See [First setup](First-setup) for every message.
 
 ## The game does not start
-- If **Continue** says "*driver* failed to start. Try another driver.", change **Settings › System › GPU driver**:
-  try **Turnip (bundled)** first, then **System driver**.
+- If **Continue** says "*driver* failed to start. Try another driver.", change **Settings › System › GPU driver**
+  to **Turnip (bundled)**. The **System driver** does not start the game on the AYN Odin 3 or the AYN Thor at the
+  moment (see [Known issues](Known-issues)); on other devices it may be worth a try.
 - If it stops on its own with no message, start the app again: a crash report is made by itself. Send it (see
   [Reporting a bug](Reporting-a-bug)).
 
