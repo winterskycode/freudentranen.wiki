@@ -17,6 +17,8 @@ This wiki never says where to get them.
 - **[Settings explained](Settings-explained)** Every setting, in the app's words.
 - **[Frame generation](Frame-generation)** Smoother motion, and how it works with the frame rate limit.
 - **[Heat and battery](Heat-and-battery)** Staying cool on long sessions.
+- **[Controls](Controls)** Button mapping, face buttons and the in-game menu.
+- **[Saves](Saves)** Back up, import and restore your save.
 - **[Something went wrong](Troubleshooting)** Fixes by symptom.
 - **[Reporting a bug](Reporting-a-bug)** How to send a report we can act on.
 

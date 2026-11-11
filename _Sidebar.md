@@ -11,6 +11,10 @@
 - [Frame generation](Frame-generation)
 - [Using LSFG](Using-LSFG)
 - [Heat and battery](Heat-and-battery)
+- [Controls](Controls)
+- [Saves](Saves)
+- [Mods](Mods)
+- [GPU drivers](GPU-drivers)
 
 **When something goes wrong**
 - [Troubleshooting](Troubleshooting)
