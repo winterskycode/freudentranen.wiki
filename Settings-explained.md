@@ -104,15 +104,15 @@ Choices: **120 Hz** (default) · 60 Hz
 
 **Frame generation** · _At once, Quick menu_
 
-Adds pictures between the ones the game draws, so motion looks smoother, with a little more input delay. Built-in is the lightest. FSR 3.1 looks better. LSFG needs your Lossless.dll, chosen in Tools > Lossless Scaling on the startup screen. Generation pauses if heat drops the screen to 60 Hz.
+Adds pictures between the ones the game draws, so motion looks smoother, with a little more input delay. Homemade is the lightest. FSR 3.1 looks better. LSFG needs your Lossless.dll, chosen in Tools > Lossless Scaling on the startup screen. Generation pauses if heat drops the screen to 60 Hz.
 
-Choices: **Off** (default) · Built-in ×2 · FSR 3.1 ×2 · LSFG ×2 · LSFG ×3 · LSFG ×4 · LSFG adaptive
+Choices: **Off** (default) · Homemade ×2 · FSR 3.1 ×2 · LSFG ×2 · LSFG ×3 · LSFG ×4 · LSFG adaptive
 
 The LSFG choices appear once you have set up [Lossless Scaling](Using-LSFG).
 
 **Game HUD** · _At once_
 
-How the game’s HUD looks with frame generation. Real frames stays sharp but moves at the game’s frame rate. Generated moves smoothly, but moving text can smear. Shown only while **Frame generation** is **Built-in ×2**, **LSFG ×2**, **LSFG ×3**, **LSFG ×4** or **LSFG adaptive**.
+How the game’s HUD looks with frame generation. Real frames stays sharp but moves at the game’s frame rate. Generated moves smoothly, but moving text can smear. Shown only while **Frame generation** is **Homemade ×2**, **LSFG ×2**, **LSFG ×3**, **LSFG ×4** or **LSFG adaptive**.
 
 Choices: **Real frames** (default) · Generated
 

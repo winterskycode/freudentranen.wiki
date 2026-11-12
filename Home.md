@@ -10,6 +10,17 @@ This wiki never says where to get them.
 > **Pre-alpha.** Expect bugs and crashes. It plays from the title screen through the open world on the device it is
 > developed on, the AYN Odin 3. Other devices have had much less testing.
 
+## What it does well
+- **60 FPS Hyrule, in your hands.** Much of the world runs at 60 FPS or more on the AYN Odin 3 (Snapdragon 8 Elite), with real, fully
+  rendered frames. Even a Snapdragon 8 Gen 2 device like the AYN Thor gets 30 to 40.
+- **Smooth, not just fast.** Evenly paced frames, and far less first-time stutter once your shaders are prepared
+  ([First setup](First-setup)).
+- **Make it yours.** Eleven upscaling filters, anti-aliasing, supersampling and frame rates up to 120: every lever is in
+  **[Settings explained](Settings-explained)**.
+- **Frame generation, three ways**, stacked on top of the real frames. See **[Frame generation](Frame-generation)**.
+- **Room to run cooler.** The CPU has room to spare, so a lower CPU speed, where your device allows one, keeps it quieter and
+  cooler at about the same frame rate. See **[Heat and battery](Heat-and-battery)**.
+
 ## Start here
 - **[Will it run on my device?](Will-it-run-on-my-device)** What has been tested, and what you need.
 - **[Install and update](Install-and-update)** Get the app and keep it up to date.

@@ -30,14 +30,14 @@ so; pick it again. See [First setup](First-setup) for every message.
 - Lower **Render resolution** (Graphics). 1280×720 is the game's own handheld size; lower sizes run faster and look
   softer.
 - Use **Console mode: Handheld**. Docked looks sharper but works the GPU much harder.
-- Turn on **Frame generation** (Frame rate) for smoother motion: **Built-in ×2** is the lightest.
+- Turn on **Frame generation** (Frame rate) for smoother motion: **Homemade ×2** is the lightest.
 - Check the device is not hot (next section).
 
 ## The device gets hot, or the frame rate drops after a while
 - When the device gets very hot, Android drops the screen to 60 Hz by itself, and frame generation pauses until it
   cools. Around 95 °C the device starts to slow itself down.
 - A lower **Frame rate limit** saves the most heat and battery. With frame generation the limit counts the generated
-  pictures too: a limit of 80 with **Built-in ×2** means the game draws 40 pictures a second and frame generation adds
+  pictures too: a limit of 80 with **Homemade ×2** means the game draws 40 pictures a second and frame generation adds
   40 more. That looks smooth and runs much cooler than no limit.
 - If your device has a fan setting, a higher fan mode helps.
 

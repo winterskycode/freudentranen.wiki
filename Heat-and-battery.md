@@ -30,6 +30,13 @@ These are the settings that helped most on the devices we tried:
 If your device has a fan or a performance mode in its own settings, a stronger fan may keep it cooler for longer, at
 the cost of noise.
 
+**A lower CPU speed, if your device lets you set one.** On the devices we tested, the game is usually limited by the
+GPU, not the CPU, so the CPU has time to spare. Lowering only the CPU's top speed, and leaving the GPU alone, can make
+the device cooler and quieter at about the same frame rate. Busy towns lean on the CPU the most, so check one after each
+step down. Some handhelds offer CPU speed limits in their performance settings or in a companion app. On the Odin 3,
+capping the CPU about a quarter below its top speed kept the frame rate on Great Sky Island the same, cost a town about
+1%, and ran the CPU almost 20 °C cooler.
+
 ## Battery
 Settings that keep the device cooler usually make the battery last longer too. Some devices also run slower while
 charging, because charging adds heat: on the AYN Thor we saw lower frame rates while it charged.

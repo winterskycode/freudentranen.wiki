@@ -18,7 +18,7 @@ last checked.
   _Checked 2026-11-11._
 
 ## Frame generation
-- **FSR 3.1** can fray hair and thin edges in fast motion. **Built-in** and **LSFG** do not have this, but have their
+- **FSR 3.1** can fray hair and thin edges in fast motion. **Homemade** and **LSFG** do not have this, but have their
   own trade-offs; see [Frame generation](Frame-generation). _Checked 2026-11-11._
 
 ## Not supported
